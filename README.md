@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/krishyad2233-rgb/LeetCode_01/tree/master/0268-missing-number) |
 | [0273-integer-to-english-words](https://github.com/krishyad2233-rgb/LeetCode_01/tree/master/0273-integer-to-english-words) |
 | [0292-nim-game](https://github.com/krishyad2233-rgb/LeetCode_01/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/krishyad2233-rgb/LeetCode_01/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/krishyad2233-rgb/LeetCode_01/tree/master/0326-power-of-three) |
 | [0335-self-crossing](https://github.com/krishyad2233-rgb/LeetCode_01/tree/master/0335-self-crossing) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/krishyad2233-rgb/LeetCode_01/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -527,6 +528,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/krishyad2233-rgb/LeetCode_01/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/krishyad2233-rgb/LeetCode_01/tree/master/0319-bulb-switcher) |
 ## Minimax
 |  |
 | ------- |
