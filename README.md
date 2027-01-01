@@ -186,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/krishyad2233-rgb/LeetCode_01/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/krishyad2233-rgb/LeetCode_01/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/krishyad2233-rgb/LeetCode_01/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/krishyad2233-rgb/LeetCode_01/tree/master/0278-first-bad-version) |
 | [1201-ugly-number-iii](https://github.com/krishyad2233-rgb/LeetCode_01/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/krishyad2233-rgb/LeetCode_01/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/krishyad2233-rgb/LeetCode_01/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -723,4 +724,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/krishyad2233-rgb/LeetCode_01/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/krishyad2233-rgb/LeetCode_01/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
